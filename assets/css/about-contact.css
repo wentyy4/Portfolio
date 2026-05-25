@@ -251,9 +251,19 @@
 
 .contact__channels {
   margin-top: 64px;
-  display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
 }
-@media (max-width: 880px) { .contact__channels { grid-template-columns: repeat(2, 1fr); } }
+.contact__channels .channel { grid-column: span 2; }
+.contact__channels .channel:nth-child(4) { grid-column: 2 / span 2; }
+.contact__channels .channel:nth-child(5) { grid-column: 4 / span 2; }
+@media (max-width: 880px) {
+  .contact__channels { grid-template-columns: repeat(2, 1fr); }
+  .contact__channels .channel,
+  .contact__channels .channel:nth-child(4),
+  .contact__channels .channel:nth-child(5) { grid-column: auto; }
+}
 .channel {
   display: flex; align-items: center; gap: 12px;
   padding: 14px 16px;
