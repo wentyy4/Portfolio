@@ -1,0 +1,1263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Artem Web Studio — Creative Web Design & Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="portfolio.css?v=8" />
+</head>
+<body class="theme-light">
+
+<!-- ============== CUSTOM CURSOR ============== -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor__dot"></div>
+  <div class="cursor__ring"></div>
+</div>
+
+<!-- ============== HEADER ============== -->
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <a href="#top" class="brand" data-magnetic>
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 20 L12 4 L21 20 M7 15 H17" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand__name">Artem Web Studio</span>
+      <span class="brand__dot" aria-hidden="true"></span>
+      <span class="brand__status">Available · Q3 ’26</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn btn--primary btn--sm" data-magnetic>
+      Start a Project
+      <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============== HERO ============== -->
+<section class="hero" data-screen-label="01 Hero">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__glow hero__glow--blue" aria-hidden="true"></div>
+  <div class="hero__glow hero__glow--cyan" aria-hidden="true"></div>
+  <div class="hero__glow hero__glow--violet" aria-hidden="true"></div>
+
+  <div class="hero__meta">
+    <div class="hero__meta-row">
+      <span class="dot dot--live"></span>
+      <span class="mono">Freelance · Web Design &amp; Development</span>
+    </div>
+    <div class="hero__meta-row">
+      <span class="mono mono--dim">EST · 2019</span>
+      <span class="mono mono--dim">— 04 live builds this quarter</span>
+    </div>
+  </div>
+
+  <div class="hero__content">
+    <h1 class="hero__title">
+      <span class="line"><span class="reveal">Websites</span></span>
+      <span class="line"><span class="reveal">that don’t just</span> <em class="hero__em"><span class="reveal">exist —</span></em></span>
+      <span class="line"><span class="reveal">they make an</span> <span class="hero__underline"><span class="reveal">impression.</span></span></span>
+    </h1>
+
+    <p class="hero__sub">
+      I design and build modern websites with strong visuals, smooth interactions,
+      and a clear business purpose. Independent studio of one — direct line, fast loops, premium output.
+    </p>
+
+    <div class="hero__cta">
+      <a href="#work" class="btn btn--primary" data-magnetic>
+        <span>Explore Work</span>
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="none"><path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#contact" class="btn btn--ghost" data-magnetic>
+        <span>Let’s Talk</span>
+        <span class="btn__pulse" aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div class="hero__chips">
+      <span class="chip"><span class="chip__dot"></span> UI Design</span>
+      <span class="chip"><span class="chip__dot"></span> Landing Pages</span>
+      <span class="chip"><span class="chip__dot"></span> Responsive</span>
+      <span class="chip"><span class="chip__dot"></span> Motion</span>
+      <span class="chip"><span class="chip__dot"></span> Clean Code</span>
+    </div>
+  </div>
+
+  <!-- Floating browser mockups + laptop -->
+  <div class="hero__stage" aria-hidden="true">
+
+    <div class="bw bw--a bw--live float" data-parallax="0.06">
+      <div class="bw__chrome">
+        <span class="bw__dot"></span><span class="bw__dot"></span><span class="bw__dot"></span>
+        <div class="bw__addr">Arcform</div>
+      </div>
+      <div class="bw__live">
+        <iframe class="bw__iframe" src="https://webconstruction.vercel.app/" loading="lazy" title="Arcform — hero preview" tabindex="-1" aria-hidden="true"></iframe>
+        <div class="bw__live-veil"></div>
+      </div>
+    </div>
+
+    <div class="bw bw--b bw--live float float--delay" data-parallax="0.11">
+      <div class="bw__chrome bw__chrome--dark">
+        <span class="bw__dot"></span><span class="bw__dot"></span><span class="bw__dot"></span>
+        <div class="bw__addr bw__addr--dark">Lumina Cinema</div>
+      </div>
+      <div class="bw__live bw__live--dark">
+        <iframe class="bw__iframe" src="https://webcinemaa.vercel.app/" loading="lazy" title="Lumina — hero preview" tabindex="-1" aria-hidden="true"></iframe>
+        <div class="bw__live-veil bw__live-veil--dark"></div>
+      </div>
+    </div>
+
+    <div class="bw bw--c float float--alt" data-parallax="0.09">
+      <div class="bw__chrome">
+        <span class="bw__dot"></span><span class="bw__dot"></span><span class="bw__dot"></span>
+        <div class="bw__addr">studio.artem/work</div>
+      </div>
+      <div class="bw__body bw__body--bento">
+        <div class="bw__tile bw__tile--lg"></div>
+        <div class="bw__tile"></div>
+        <div class="bw__tile"></div>
+        <div class="bw__tile bw__tile--wide"></div>
+      </div>
+    </div>
+
+    <!-- Laptop centerpiece -->
+    <div class="laptop" data-parallax="0.03">
+      <div class="laptop__screen">
+        <div class="laptop__chrome">
+          <span></span><span></span><span></span>
+          <div class="laptop__addr">artem.studio</div>
+          <div class="laptop__pill">Live</div>
+        </div>
+        <div class="laptop__page">
+          <div class="laptop__left">
+            <div class="laptop__eyebrow mono">CASE 01 / 04</div>
+            <div class="laptop__h">
+              Designed in<br/>the open.
+            </div>
+            <div class="laptop__rows">
+              <span></span><span style="width:78%"></span><span style="width:55%"></span>
+            </div>
+            <div class="laptop__btns">
+              <span class="laptop__btn laptop__btn--p">View case</span>
+              <span class="laptop__btn">Process →</span>
+            </div>
+          </div>
+          <div class="laptop__right">
+            <div class="laptop__art"></div>
+            <div class="laptop__mini">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="laptop__base"></div>
+      <div class="laptop__notch"></div>
+    </div>
+
+    <!-- Floating UI fragments -->
+    <div class="ui-bit ui-bit--a float" data-parallax="0.14">
+      <div class="ui-bit__head">
+        <span class="mono">/ scroll</span>
+        <span class="ui-bit__pct">62%</span>
+      </div>
+      <div class="ui-bit__bar"><span style="width:62%"></span></div>
+    </div>
+
+    <div class="ui-bit ui-bit--b float float--delay" data-parallax="0.18">
+      <div class="ui-bit__check">
+        <svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8.5L7 12L13 5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div>
+        <div class="ui-bit__t">Lighthouse 100</div>
+        <div class="ui-bit__d mono">perf · a11y · seo</div>
+      </div>
+    </div>
+
+    <div class="ui-bit ui-bit--c float" data-parallax="0.12">
+      <div class="ui-bit__swatches">
+        <span style="background:#0B0F19"></span>
+        <span style="background:#2563EB"></span>
+        <span style="background:#22D3EE"></span>
+        <span style="background:#F7F8FA"></span>
+      </div>
+      <div class="mono ui-bit__d">palette · v3</div>
+    </div>
+  </div>
+
+  <a href="#work" class="hero__scroll" aria-label="Scroll to work">
+    <div class="hero__scroll-track"><span class="hero__scroll-dot"></span></div>
+    <span class="mono">scroll</span>
+  </a>
+</section>
+
+<!-- ============== SELECTED WORK ============== -->
+<section class="work" id="work" data-screen-label="02 Selected Work">
+  <div class="work__intro">
+    <div class="section-eyebrow">
+      <span class="mono">/ 02</span>
+      <span class="mono mono--dim">selected work</span>
+    </div>
+    <div class="work__intro-grid">
+      <h2 class="section-title">
+        Selected<br/>
+        <em>Work.</em>
+      </h2>
+      <div class="work__intro-right">
+        <p class="section-lead">
+          A small, deliberate set of recent builds — concept,
+          design and front-end shipped by one studio.
+          Drag, scroll, or use the arrows to move through.
+        </p>
+        <div class="work__controls">
+          <button class="round-btn" id="workPrev" aria-label="Previous project">
+            <svg viewBox="0 0 16 16" width="16" height="16" fill="none"><path d="M13 8H3M3 8L7.5 3.5M3 8L7.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="round-btn" id="workNext" aria-label="Next project">
+            <svg viewBox="0 0 16 16" width="16" height="16" fill="none"><path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="work__progress"><span id="workProgress"></span></div>
+          <div class="mono mono--dim" id="workCounter">01 / 04</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="work__rail-wrap">
+    <div class="work__rail" id="workRail">
+
+      <!-- Project 1 - Arcform (Live preview) -->
+      <article class="proj proj--arc proj--live" data-proj="1">
+        <a class="proj__mockup" href="https://webconstruction.vercel.app/" target="_blank" rel="noopener" data-magnetic>
+          <div class="proj__browser">
+            <div class="proj__chrome"><span></span><span></span><span></span><span class="proj__addr">Arcform</span></div>
+            <div class="proj__live">
+              <iframe class="proj__iframe" src="https://webconstruction.vercel.app/" loading="lazy" title="Arcform Construction — live preview" tabindex="-1" aria-hidden="true"></iframe>
+              <div class="proj__live-veil" aria-hidden="true"></div>
+              <div class="proj__live-cta">
+                <span class="mono mono--dim">live preview</span>
+                <span class="proj__live-open">Open site
+                  <svg viewBox="0 0 16 16" width="12" height="12" fill="none"><path d="M6 4H12V10M12 4L4 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="proj__sticker mono">● LIVE</div>
+        </a>
+        <div class="proj__info">
+          <div class="proj__tag mono">01 — Construction Company Website</div>
+          <h3 class="proj__title">Arcform Construction</h3>
+          <p class="proj__desc">
+            A premium website concept for a modern construction company with architectural visuals,
+            strong typography, and clear service presentation.
+          </p>
+          <div class="proj__tags">
+            <span>Web Design</span><span>Landing Page</span><span>Responsive</span>
+          </div>
+          <a class="proj__cta" href="https://webconstruction.vercel.app/" target="_blank" rel="noopener" data-magnetic>
+            <span>View Project</span>
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Project 2 - Lumina (Live preview) -->
+      <article class="proj proj--lumina proj--live" data-proj="2">
+        <a class="proj__mockup" href="https://webcinemaa.vercel.app/" target="_blank" rel="noopener" data-magnetic>
+          <div class="proj__browser proj__browser--dark">
+            <div class="proj__chrome proj__chrome--dark"><span></span><span></span><span></span><span class="proj__addr proj__addr--dark">Lumina Cinema</span></div>
+            <div class="proj__live proj__live--dark">
+              <iframe class="proj__iframe" src="https://webcinemaa.vercel.app/" loading="lazy" title="Lumina Cinema — live preview" tabindex="-1" aria-hidden="true"></iframe>
+              <div class="proj__live-veil proj__live-veil--dark" aria-hidden="true"></div>
+              <div class="proj__live-cta proj__live-cta--dark">
+                <span class="mono mono--dim">live preview</span>
+                <span class="proj__live-open">Open site
+                  <svg viewBox="0 0 16 16" width="12" height="12" fill="none"><path d="M6 4H12V10M12 4L4 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="proj__sticker proj__sticker--dark mono">● LIVE</div>
+        </a>
+        <div class="proj__info">
+          <div class="proj__tag mono">02 — Cinema / Entertainment Website</div>
+          <h3 class="proj__title">Lumina Cinema</h3>
+          <p class="proj__desc">
+            A dark cinematic interface with immersive visuals, bold movie-style layout,
+            and polished content sections.
+          </p>
+          <div class="proj__tags">
+            <span>UI Design</span><span>Dark UI</span><span>Entertainment</span>
+          </div>
+          <a class="proj__cta" href="https://webcinemaa.vercel.app/" target="_blank" rel="noopener" data-magnetic>
+            <span>View Project</span>
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Project 3 - Portfolio -->
+      <article class="proj proj--folio" data-proj="3">
+        <div class="proj__mockup">
+          <div class="proj__browser">
+            <div class="proj__chrome"><span></span><span></span><span></span><span class="proj__addr">may.folio</span></div>
+            <div class="proj__site proj__site--folio">
+              <div class="proj__site-nav"><span>May</span><span>Work</span><span>Now</span><span>Contact</span></div>
+              <div class="proj__folio-hero">
+                <div class="proj__folio-h">
+                  <span class="folio-rotate"><em>Designer.</em></span>
+                  <span class="folio-rotate"><em>Builder.</em></span>
+                  <span class="folio-rotate"><em>Storyteller.</em></span>
+                </div>
+                <div class="proj__folio-side">
+                  <div class="folio-circle"></div>
+                  <div class="folio-tags"><span>HTML</span><span>CSS</span><span>JS</span><span>Figma</span></div>
+                </div>
+              </div>
+              <div class="proj__folio-now">
+                <span class="mono mono--dim">/ now</span>
+                <span>Currently building case 03 — a small museum.</span>
+              </div>
+            </div>
+          </div>
+          <div class="proj__sticker mono">✺ MOTION</div>
+        </div>
+        <div class="proj__info">
+          <div class="proj__tag mono">03 — Personal Brand Website</div>
+          <h3 class="proj__title">Creative Portfolio</h3>
+          <p class="proj__desc">
+            A one-page portfolio experience with interactive sections,
+            smooth animations, and clear personal positioning.
+          </p>
+          <div class="proj__tags">
+            <span>Portfolio</span><span>Personal Brand</span><span>Motion</span>
+          </div>
+          <a class="proj__cta" data-magnetic>
+            <span>View Project</span>
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Project 4 - Business -->
+      <article class="proj proj--biz" data-proj="4">
+        <div class="proj__mockup">
+          <div class="proj__browser">
+            <div class="proj__chrome"><span></span><span></span><span></span><span class="proj__addr">northform.co</span></div>
+            <div class="proj__site proj__site--biz">
+              <div class="proj__site-nav"><span>Northform</span><span>Product</span><span>Pricing</span><span>Demo</span></div>
+              <div class="proj__biz-hero">
+                <div class="proj__biz-eyebrow mono">For modern operations teams</div>
+                <div class="proj__biz-h">Move the<br/>needle, weekly.</div>
+                <div class="proj__biz-btn-row">
+                  <span class="proj__biz-btn proj__biz-btn--p">Start free →</span>
+                  <span class="proj__biz-btn">Book demo</span>
+                </div>
+              </div>
+              <div class="proj__biz-card-row">
+                <div class="proj__biz-card"><span class="mono mono--dim">▲ 142%</span><span>weekly active</span></div>
+                <div class="proj__biz-card proj__biz-card--blue"><span class="mono mono--bright">— 38 min</span><span>avg. response</span></div>
+                <div class="proj__biz-card"><span class="mono mono--dim">99.99%</span><span>uptime</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="proj__sticker mono">$ CONVERSION</div>
+        </div>
+        <div class="proj__info">
+          <div class="proj__tag mono">04 — Service Website</div>
+          <h3 class="proj__title">Business Landing Page</h3>
+          <p class="proj__desc">
+            A conversion-focused landing page with clean structure, strong CTA blocks,
+            and modern visual hierarchy.
+          </p>
+          <div class="proj__tags">
+            <span>Landing Page</span><span>UX</span><span>Business</span>
+          </div>
+          <a class="proj__cta" data-magnetic>
+            <span>View Project</span>
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- end card -->
+      <article class="proj proj--end">
+        <div class="proj__end">
+          <div class="mono mono--dim">/ end of reel</div>
+          <h3>More work in DMs.</h3>
+          <p>Selective on what goes public. Tell me what you’re building and I’ll send the closest case.</p>
+          <a href="#contact" class="btn btn--primary" data-magnetic>
+            <span>Start a Project</span>
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== SERVICES BENTO ============== -->
+<section class="services" id="services" data-screen-label="03 Services">
+  <div class="services__head">
+    <div class="section-eyebrow">
+      <span class="mono">/ 03</span>
+      <span class="mono mono--dim">what i create</span>
+    </div>
+    <div class="services__head-grid">
+      <h2 class="section-title">
+        What I<br/><em>create.</em>
+      </h2>
+      <p class="section-lead">
+        Websites that combine visual style, usability, and clear communication.
+        Pick the slice that fits — or start with the full ride.
+      </p>
+    </div>
+  </div>
+
+  <div class="bento">
+    <!-- 1 Landing Pages - large -->
+    <div class="bento__card bento__card--lg bento__card--landing">
+      <div class="bento__head">
+        <span class="mono mono--dim">01</span>
+        <span class="bento__tag">flagship</span>
+      </div>
+      <div class="bento__art bento__art--landing">
+        <div class="bento__mini-browser">
+          <div class="bento__mini-chrome"><span></span><span></span><span></span></div>
+          <div class="bento__mini-body">
+            <div class="bento__mini-h">Headline that<br/>actually sells.</div>
+            <div class="bento__mini-row"><span></span><span style="width:60%"></span></div>
+            <div class="bento__mini-btns"><span class="b1">Start</span><span class="b2">Demo</span></div>
+            <div class="bento__mini-grid">
+              <div></div><div></div><div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bento__foot">
+        <h3>Landing Pages</h3>
+        <p>One-page builds engineered for first impressions and conversion.</p>
+      </div>
+    </div>
+
+    <!-- 2 Portfolio -->
+    <div class="bento__card bento__card--folio">
+      <div class="bento__head">
+        <span class="mono mono--dim">02</span>
+        <span class="bento__tag">personal</span>
+      </div>
+      <div class="bento__art bento__art--folio">
+        <div class="folio-orb"></div>
+        <div class="folio-ring"></div>
+      </div>
+      <div class="bento__foot">
+        <h3>Portfolio Websites</h3>
+        <p>For creatives who need their work, not a template, to be the loudest thing on screen.</p>
+      </div>
+    </div>
+
+    <!-- 3 Business - wide -->
+    <div class="bento__card bento__card--wide bento__card--biz">
+      <div class="bento__head">
+        <span class="mono mono--dim">03</span>
+        <span class="bento__tag">b2b</span>
+      </div>
+      <div class="bento__art bento__art--biz">
+        <div class="biz-stat"><div class="mono mono--dim">▲ trial</div><div>+38%</div></div>
+        <div class="biz-stat biz-stat--mid"><div class="mono mono--dim">▼ bounce</div><div>−24%</div></div>
+        <div class="biz-stat biz-stat--blue"><div class="mono">/ paid</div><div>$48k</div></div>
+        <div class="biz-line"></div>
+      </div>
+      <div class="bento__foot">
+        <h3>Business Websites</h3>
+        <p>Clean structure, persuasive copy blocks, fast pages — built to make the next sales call easier.</p>
+      </div>
+    </div>
+
+    <!-- 4 UI/UX -->
+    <div class="bento__card bento__card--uiux">
+      <div class="bento__head">
+        <span class="mono mono--dim">04</span>
+        <span class="bento__tag">discovery</span>
+      </div>
+      <div class="bento__art bento__art--uiux">
+        <div class="ui-frame">
+          <span class="ui-frame__hand"></span>
+          <div class="ui-frame__btn"></div>
+          <div class="ui-frame__rows"><span></span><span></span></div>
+          <div class="ui-frame__node"></div>
+        </div>
+      </div>
+      <div class="bento__foot">
+        <h3>UI / UX Design</h3>
+        <p>Wireframes, flows, and pixel-level interface design before a single line of code.</p>
+      </div>
+    </div>
+
+    <!-- 5 Redesign -->
+    <div class="bento__card bento__card--redesign">
+      <div class="bento__head">
+        <span class="mono mono--dim">05</span>
+        <span class="bento__tag">refresh</span>
+      </div>
+      <div class="bento__art bento__art--redesign">
+        <div class="redesign-before">
+          <div class="rd-row"></div><div class="rd-row" style="width:60%"></div>
+          <div class="rd-box"></div>
+        </div>
+        <div class="redesign-arrow mono">→</div>
+        <div class="redesign-after">
+          <div class="rd-row-a"></div>
+          <div class="rd-grid"><div></div><div></div><div></div><div></div></div>
+        </div>
+      </div>
+      <div class="bento__foot">
+        <h3>Website Redesign</h3>
+        <p>Refit an existing site with a new structure, system, and finish without losing what works.</p>
+      </div>
+    </div>
+
+    <!-- 6 Responsive - wide -->
+    <div class="bento__card bento__card--wide bento__card--resp">
+      <div class="bento__head">
+        <span class="mono mono--dim">06</span>
+        <span class="bento__tag">build</span>
+      </div>
+      <div class="bento__art bento__art--resp">
+        <div class="resp-mac"></div>
+        <div class="resp-tab"></div>
+        <div class="resp-phone"></div>
+      </div>
+      <div class="bento__foot">
+        <h3>Responsive Web Development</h3>
+        <p>Hand-coded front-ends — semantic HTML, accessible, fast across desktop, tablet, and mobile.</p>
+      </div>
+    </div>
+
+    <!-- 7 Visual concepts -->
+    <div class="bento__card bento__card--visual">
+      <div class="bento__head">
+        <span class="mono mono--dim">07</span>
+        <span class="bento__tag">concept</span>
+      </div>
+      <div class="bento__art bento__art--visual">
+        <div class="vis-swatch" style="background:#0B0F19"></div>
+        <div class="vis-swatch" style="background:#2563EB"></div>
+        <div class="vis-swatch" style="background:#22D3EE"></div>
+        <div class="vis-swatch" style="background:#F7F8FA;border:1px solid rgba(0,0,0,0.08)"></div>
+        <div class="vis-type">Aa</div>
+      </div>
+      <div class="bento__foot">
+        <h3>Visual Concepts</h3>
+        <p>Mood, palette, type, and a single hero composition that proves the direction before scope grows.</p>
+      </div>
+    </div>
+
+    <!-- 8 Motion -->
+    <div class="bento__card bento__card--motion">
+      <div class="bento__head">
+        <span class="mono mono--dim">08</span>
+        <span class="bento__tag">polish</span>
+      </div>
+      <div class="bento__art bento__art--motion">
+        <div class="motion-track"></div>
+        <div class="motion-puck"></div>
+        <div class="motion-cursor"></div>
+      </div>
+      <div class="bento__foot">
+        <h3>Motion &amp; Micro-interactions</h3>
+        <p>Hover states, scroll-driven reveals, and subtle motion that makes the whole site feel alive.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== DESIGN PHILOSOPHY ============== -->
+<section class="philosophy" data-screen-label="04 Philosophy">
+  <div class="philosophy__grid-bg" aria-hidden="true"></div>
+  <div class="philosophy__inner">
+    <div class="section-eyebrow">
+      <span class="mono">/ 04</span>
+      <span class="mono mono--dim">philosophy</span>
+    </div>
+
+    <div class="philosophy__layout">
+      <h2 class="philosophy__title">
+        Not just<br/>
+        <em>pretty screens.</em>
+      </h2>
+
+      <div class="philosophy__body">
+        <p class="philosophy__lede">
+          A good website should look impressive — but it also has to be
+          <span class="hl hl--blue" data-word>clear</span>, fast,
+          <span class="hl hl--cyan" data-word>responsive</span>, and easy to use.
+        </p>
+        <p class="philosophy__p">
+          I focus on creating websites that feel
+          <span class="hl hl--violet" data-word>modern</span>, guide the visitor naturally,
+          and help brands look more professional online — sites that don’t just rank,
+          they get
+          <span class="hl hl--blue" data-word>remembered</span>.
+        </p>
+
+        <ul class="philosophy__list">
+          <li><span class="mono mono--dim">01</span> Brief in plain words, not buzzwords</li>
+          <li><span class="mono mono--dim">02</span> Structure before pixels, every time</li>
+          <li><span class="mono mono--dim">03</span> One source of truth for type &amp; color</li>
+          <li><span class="mono mono--dim">04</span> Ship to the slowest device in the room</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="philosophy__ticker" aria-hidden="true">
+      <div class="philosophy__ticker-track">
+        <span>clear · </span><span>modern · </span><span>responsive · </span><span>memorable · </span>
+        <span>fast · </span><span>accessible · </span><span>clear · </span><span>modern · </span>
+        <span>responsive · </span><span>memorable · </span><span>fast · </span><span>accessible · </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== PROCESS ============== -->
+<section class="process" id="process" data-screen-label="05 Process">
+  <div class="process__sticky">
+    <div class="section-eyebrow">
+      <span class="mono">/ 05</span>
+      <span class="mono mono--dim">process</span>
+    </div>
+    <h2 class="section-title">
+      From idea<br/>to <em>website.</em>
+    </h2>
+    <p class="section-lead">
+      Five honest steps. No mystery deliverables, no surprise invoices —
+      you see the project move from a blank page to a launched site.
+    </p>
+    <div class="process__legend">
+      <div class="mono mono--dim">step</div>
+      <div class="mono mono--dim">est. time</div>
+    </div>
+  </div>
+
+  <ol class="process__steps">
+    <li class="step" data-step="01">
+      <div class="step__num">01</div>
+      <div class="step__body">
+        <div class="step__hd">
+          <h3>Discover</h3>
+          <span class="mono mono--dim">≈ 3–5 days</span>
+        </div>
+        <p>We define the goal, audience, style, and website structure. One short call, one shared doc, one source of truth.</p>
+        <div class="step__chips"><span>Brief</span><span>Goals</span><span>Audit</span><span>References</span></div>
+      </div>
+      <div class="step__art">
+        <div class="step-doc">
+          <div class="mono mono--dim">brief.md</div>
+          <div></div><div style="width:80%"></div><div style="width:60%"></div>
+          <div class="step-doc__pill">goal · brand · scope</div>
+        </div>
+      </div>
+    </li>
+
+    <li class="step" data-step="02">
+      <div class="step__num">02</div>
+      <div class="step__body">
+        <div class="step__hd">
+          <h3>Structure</h3>
+          <span class="mono mono--dim">≈ 3–4 days</span>
+        </div>
+        <p>I create the layout logic and content flow — wireframes that decide the shape of every section before pixels arrive.</p>
+        <div class="step__chips"><span>Sitemap</span><span>Wireframes</span><span>Content</span></div>
+      </div>
+      <div class="step__art">
+        <div class="step-wires">
+          <div class="wire wire--a"></div>
+          <div class="wire wire--b"></div>
+          <div class="wire wire--c"></div>
+          <div class="wire wire--d"></div>
+        </div>
+      </div>
+    </li>
+
+    <li class="step" data-step="03">
+      <div class="step__num">03</div>
+      <div class="step__body">
+        <div class="step__hd">
+          <h3>Design</h3>
+          <span class="mono mono--dim">≈ 1–2 weeks</span>
+        </div>
+        <p>I build a strong visual concept with typography, spacing, colors, and UI details — pixel-perfect, fully responsive.</p>
+        <div class="step__chips"><span>Type system</span><span>Palette</span><span>UI kit</span><span>Hi-fi screens</span></div>
+      </div>
+      <div class="step__art">
+        <div class="step-design">
+          <div class="step-design__swatches">
+            <span style="background:#0B0F19"></span>
+            <span style="background:#2563EB"></span>
+            <span style="background:#22D3EE"></span>
+          </div>
+          <div class="step-design__type">Aa</div>
+          <div class="step-design__rows"><span></span><span style="width:65%"></span></div>
+        </div>
+      </div>
+    </li>
+
+    <li class="step" data-step="04">
+      <div class="step__num">04</div>
+      <div class="step__body">
+        <div class="step__hd">
+          <h3>Develop</h3>
+          <span class="mono mono--dim">≈ 1–2 weeks</span>
+        </div>
+        <p>The design becomes a responsive working website — hand-coded, animated, and tested across modern devices.</p>
+        <div class="step__chips"><span>HTML</span><span>CSS</span><span>JS</span><span>Motion</span></div>
+      </div>
+      <div class="step__art">
+        <div class="step-code">
+          <div class="step-code__line"><span class="t-key">.hero</span> {</div>
+          <div class="step-code__line">&nbsp;&nbsp;<span class="t-prop">grid</span>: <span class="t-val">12 / 1fr;</span></div>
+          <div class="step-code__line">&nbsp;&nbsp;<span class="t-prop">motion</span>: <span class="t-val">on-scroll;</span></div>
+          <div class="step-code__line">}</div>
+          <div class="step-code__caret"></div>
+        </div>
+      </div>
+    </li>
+
+    <li class="step" data-step="05">
+      <div class="step__num">05</div>
+      <div class="step__body">
+        <div class="step__hd">
+          <h3>Launch</h3>
+          <span class="mono mono--dim">≈ 2–3 days</span>
+        </div>
+        <p>Final checks, optimization, and preparation for sharing with clients — domain, analytics, handoff, the works.</p>
+        <div class="step__chips"><span>QA</span><span>Perf</span><span>SEO</span><span>Handover</span></div>
+      </div>
+      <div class="step__art">
+        <div class="step-launch">
+          <div class="step-launch__ring"></div>
+          <div class="step-launch__dot"></div>
+          <div class="mono mono--dim">deploy.live</div>
+        </div>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- ============== ABOUT ============== -->
+<section class="about" id="about" data-screen-label="06 About">
+  <div class="about__grid-bg" aria-hidden="true"></div>
+  <div class="about__inner">
+    <div class="section-eyebrow section-eyebrow--about">
+      <span class="mono">/ 06</span>
+      <span class="mono mono--dim">about</span>
+    </div>
+
+    <div class="about__layout">
+      <div class="about__left">
+        <h2 class="section-title section-title--light">
+          Designer<br/>with a <em>developer<br/>mindset.</em>
+        </h2>
+        <p class="about__p">
+          I create modern websites that look clean, feel interactive, and work properly across devices.
+          My approach combines visual design, structure, and practical development —
+          so the final result is not only stylish but also usable and client-ready.
+        </p>
+        <p class="about__p about__p--dim">
+          Independent, remote, and quietly opinionated. I work directly with founders,
+          marketers, and other designers — no agency layers between you and the file.
+        </p>
+
+        <div class="about__stats">
+          <div><div class="about__stat-n">06+</div><div class="mono mono--dim">years shipping</div></div>
+          <div><div class="about__stat-n">40+</div><div class="mono mono--dim">sites in the wild</div></div>
+          <div><div class="about__stat-n">04</div><div class="mono mono--dim">live this quarter</div></div>
+        </div>
+      </div>
+
+      <div class="about__right">
+        <!-- Workspace visual -->
+        <div class="about__workspace">
+          <div class="ws-mac">
+            <div class="ws-mac__bar"><span></span><span></span><span></span></div>
+            <div class="ws-mac__body">
+              <div class="ws-mac__side"><span></span><span></span><span></span><span></span></div>
+              <div class="ws-mac__art"></div>
+            </div>
+          </div>
+
+          <div class="ws-card ws-card--fig">
+            <span class="mono">F</span>
+            <div><div>Figma file</div><div class="mono mono--dim">/ system v3</div></div>
+          </div>
+
+          <div class="ws-card ws-card--code">
+            <span class="mono">⌘</span>
+            <div><div>Local · :3000</div><div class="mono mono--dim">hot reload</div></div>
+          </div>
+
+          <div class="ws-card ws-card--ship">
+            <div class="ws-card__check">
+              <svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8.5L7 12L13 5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div><div>Shipped today</div><div class="mono mono--dim">02 · 02 — done</div></div>
+          </div>
+
+          <div class="ws-coffee">
+            <div class="ws-coffee__cup"></div>
+            <div class="ws-coffee__steam"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="about__skills">
+          <div class="mono mono--dim about__skills-label">/ stack</div>
+          <div class="skill-grid">
+            <span>Figma</span><span>Web Design</span><span>UI / UX</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            <span>React</span><span>Next.js</span><span>Tailwind CSS</span>
+            <span>Photoshop</span><span>Illustrator</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== MARQUEE ============== -->
+<section class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Figma</span><span class="dot-sep">●</span>
+    <span><em>Web Design</em></span><span class="dot-sep">●</span>
+    <span>UI / UX</span><span class="dot-sep">●</span>
+    <span><em>Landing Pages</em></span><span class="dot-sep">●</span>
+    <span>React</span><span class="dot-sep">●</span>
+    <span><em>Next.js</em></span><span class="dot-sep">●</span>
+    <span>Tailwind CSS</span><span class="dot-sep">●</span>
+    <span><em>Motion Design</em></span><span class="dot-sep">●</span>
+    <span>Responsive Design</span><span class="dot-sep">●</span>
+    <span><em>Photoshop</em></span><span class="dot-sep">●</span>
+    <span>Illustrator</span><span class="dot-sep">●</span>
+    <!-- duplicate for seamless loop -->
+    <span>Figma</span><span class="dot-sep">●</span>
+    <span><em>Web Design</em></span><span class="dot-sep">●</span>
+    <span>UI / UX</span><span class="dot-sep">●</span>
+    <span><em>Landing Pages</em></span><span class="dot-sep">●</span>
+    <span>React</span><span class="dot-sep">●</span>
+    <span><em>Next.js</em></span><span class="dot-sep">●</span>
+    <span>Tailwind CSS</span><span class="dot-sep">●</span>
+    <span><em>Motion Design</em></span><span class="dot-sep">●</span>
+    <span>Responsive Design</span><span class="dot-sep">●</span>
+    <span><em>Photoshop</em></span><span class="dot-sep">●</span>
+    <span>Illustrator</span><span class="dot-sep">●</span>
+  </div>
+</section>
+
+<!-- ============== CONTACT ============== -->
+<section class="contact" id="contact" data-screen-label="07 Contact">
+  <div class="contact__grid-bg" aria-hidden="true"></div>
+  <div class="contact__glow contact__glow--a" aria-hidden="true"></div>
+  <div class="contact__glow contact__glow--b" aria-hidden="true"></div>
+
+  <!-- Floating mini cards -->
+  <div class="contact__floats" aria-hidden="true">
+    <div class="float-card float-card--a">
+      <div class="float-card__chrome"><span></span><span></span><span></span></div>
+      <div class="float-card__line"></div>
+      <div class="float-card__line" style="width:60%"></div>
+      <div class="float-card__cta">Book →</div>
+    </div>
+    <div class="float-card float-card--b">
+      <div class="float-card__chrome float-card__chrome--dark"><span></span><span></span><span></span></div>
+      <div class="float-card__poster"></div>
+    </div>
+    <div class="float-card float-card--c">
+      <div class="float-card__chrome"><span></span><span></span><span></span></div>
+      <div class="float-card__grid">
+        <div></div><div></div><div></div><div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact__inner">
+    <div class="section-eyebrow section-eyebrow--light">
+      <span class="mono">/ 07</span>
+      <span class="mono mono--dim">contact</span>
+    </div>
+
+    <h2 class="contact__title">
+      Let’s build something<br/>
+      that looks <em>expensive.</em>
+    </h2>
+
+    <p class="contact__sub">
+      Have an idea for a website? I can help turn it into a modern, clean,
+      and memorable online experience.
+    </p>
+
+    <div class="contact__cta">
+      <a href="mailto:hi@artem.studio" class="btn btn--primary btn--glow" data-magnetic>
+        <span>Start a Project</span>
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="none"><path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#work" class="btn btn--ghost btn--ghost-light" data-magnetic>
+        <span>View Work</span>
+      </a>
+    </div>
+
+    <div class="contact__channels">
+      <a class="channel" data-magnetic>
+        <span class="channel__icon">✈</span>
+        <span>
+          <span class="mono mono--dim">telegram</span>
+          <span>@artem.studio</span>
+        </span>
+      </a>
+      <a class="channel" data-magnetic>
+        <span class="channel__icon">@</span>
+        <span>
+          <span class="mono mono--dim">email</span>
+          <span>hi@artem.studio</span>
+        </span>
+      </a>
+      <a class="channel" data-magnetic>
+        <span class="channel__icon">◎</span>
+        <span>
+          <span class="mono mono--dim">instagram</span>
+          <span>@artem.builds</span>
+        </span>
+      </a>
+      <a class="channel" data-magnetic>
+        <span class="channel__icon">B</span>
+        <span>
+          <span class="mono mono--dim">behance</span>
+          <span>be / artem</span>
+        </span>
+      </a>
+      <a class="channel" data-magnetic>
+        <span class="channel__icon">⌥</span>
+        <span>
+          <span class="mono mono--dim">github</span>
+          <span>gh / artem-studio</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__left">
+      <div class="brand brand--footer">
+        <span class="brand__mark"><svg viewBox="0 0 24 24" fill="none"><path d="M3 20 L12 4 L21 20 M7 15 H17" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="brand__name">Artem Web Studio</span>
+      </div>
+      <p>Creative websites for brands, businesses, and personal projects.</p>
+    </div>
+
+    <div class="footer__col">
+      <div class="mono mono--dim">/ navigate</div>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer__col">
+      <div class="mono mono--dim">/ elsewhere</div>
+      <a>Telegram</a>
+      <a>Email</a>
+      <a>Instagram</a>
+      <a>Behance</a>
+      <a>GitHub</a>
+    </div>
+
+    <div class="footer__col footer__col--cta">
+      <div class="mono mono--dim">/ next opening</div>
+      <div class="footer__opening">August ’26 →</div>
+      <a href="#contact" class="footer__book">Book a slot</a>
+    </div>
+  </div>
+
+  <div class="footer__base">
+    <div class="mono mono--dim">© 2026 Artem Web Studio · All rights reserved</div>
+    <div class="mono mono--dim">Designed &amp; built in-house · v3.0</div>
+  </div>
+</footer>
+
+</main>
+
+<script>
+/* Artem Web Studio — Portfolio interactions */
+(() => {
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Header on scroll */
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => {
+    if (window.scrollY > 24) header.classList.add('is-scrolled');
+    else header.classList.remove('is-scrolled');
+  };
+  document.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* Custom cursor */
+  const cursor = document.getElementById('cursor');
+  const dot = cursor.querySelector('.cursor__dot');
+  const ring = cursor.querySelector('.cursor__ring');
+  let mx = window.innerWidth / 2, my = window.innerHeight / 2;
+  let rx = mx, ry = my;
+  const isFine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  if (isFine && !prefersReduced) {
+    document.addEventListener('mousemove', (e) => {
+      mx = e.clientX; my = e.clientY;
+      dot.style.transform = `translate(${mx}px, ${my}px) translate(-50%, -50%)`;
+    });
+    const animateRing = () => {
+      rx += (mx - rx) * 0.18;
+      ry += (my - ry) * 0.18;
+      ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%, -50%)`;
+      requestAnimationFrame(animateRing);
+    };
+    animateRing();
+
+    document.addEventListener('mouseleave', () => cursor.classList.add('is-hidden'));
+    document.addEventListener('mouseenter', () => cursor.classList.remove('is-hidden'));
+    document.addEventListener('scroll', () => cursor.classList.remove('is-hover'), { passive: true });
+
+    const hoverables = 'a, button, [data-magnetic], .proj, .bento__card, .channel, .chip';
+    document.querySelectorAll(hoverables).forEach(el => {
+      el.addEventListener('mouseenter', () => cursor.classList.add('is-hover'));
+      el.addEventListener('mouseleave', () => cursor.classList.remove('is-hover'));
+    });
+  } else {
+    cursor.style.display = 'none';
+  }
+
+  /* Magnetic buttons */
+  if (isFine && !prefersReduced) {
+    document.querySelectorAll('[data-magnetic]').forEach(el => {
+      el.addEventListener('mousemove', (e) => {
+        const r = el.getBoundingClientRect();
+        const x = e.clientX - r.left - r.width / 2;
+        const y = e.clientY - r.top - r.height / 2;
+        const strength = el.classList.contains('round-btn') ? 0.35
+          : el.classList.contains('proj__mockup') ? 0.04
+          : 0.14;
+        el.style.transform = `translate(${x * strength}px, ${y * strength}px)`;
+      });
+      el.addEventListener('mouseleave', () => { el.style.transform = ''; });
+    });
+  }
+
+  /* Hero parallax */
+  const parallaxEls = document.querySelectorAll('[data-parallax]');
+  let pmx = 0, pmy = 0;
+  if (isFine && !prefersReduced) {
+    document.addEventListener('mousemove', (e) => {
+      pmx = (e.clientX / window.innerWidth - 0.5) * 2;
+      pmy = (e.clientY / window.innerHeight - 0.5) * 2;
+    });
+    const animateParallax = () => {
+      parallaxEls.forEach(el => {
+        const strength = parseFloat(el.dataset.parallax) || 0.05;
+        const tx = pmx * strength * 60;
+        const ty = pmy * strength * 60;
+        el.style.translate = `${tx}px ${ty}px`;
+      });
+      requestAnimationFrame(animateParallax);
+    };
+    animateParallax();
+  }
+
+  /* Scroll reveal */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.18, rootMargin: '0px 0px -60px 0px' });
+  document.querySelectorAll('.step, .reveal-on-scroll').forEach(el => io.observe(el));
+
+  /* Folio rotate */
+  const folioWords = document.querySelectorAll('.folio-rotate');
+  if (folioWords.length) {
+    let idx = 0;
+    setInterval(() => {
+      folioWords.forEach(w => w.style.opacity = '0.35');
+      idx = (idx + 1) % folioWords.length;
+      folioWords[idx].style.opacity = '1';
+    }, 2200);
+  }
+
+  /* Work rail */
+  const rail = document.getElementById('workRail');
+  const railWrap = rail?.parentElement;
+  const prevBtn = document.getElementById('workPrev');
+  const nextBtn = document.getElementById('workNext');
+  const progress = document.getElementById('workProgress');
+  const counter = document.getElementById('workCounter');
+
+  if (rail && railWrap) {
+    const projs = Array.from(rail.querySelectorAll('.proj:not(.proj--end)'));
+    const slides = projs;
+    const total = projs.length;
+    let targetSlide = null;
+    let targetResetTimer = null;
+
+    const getInset = () => parseFloat(window.getComputedStyle(rail).paddingInlineStart) || 0;
+    const getActiveSlide = (list = slides) => {
+      const inset = getInset();
+      const wrapRect = railWrap.getBoundingClientRect();
+      const visibleLeft = wrapRect.left + inset;
+      const visibleRight = wrapRect.right - inset;
+      let closest = list[0];
+      let bestVisible = -1;
+      let bestDist = Infinity;
+      list.forEach(slide => {
+        const rect = slide.getBoundingClientRect();
+        const visible = Math.max(0, Math.min(rect.right, visibleRight) - Math.max(rect.left, visibleLeft));
+        const dist = Math.abs(rect.left - visibleLeft);
+        if (visible > bestVisible || (visible === bestVisible && dist < bestDist)) {
+          bestVisible = visible;
+          bestDist = dist;
+          closest = slide;
+        }
+      });
+      return closest;
+    };
+    const getSlideLeft = slide => slide.offsetLeft - slides[0].offsetLeft;
+    const navigate = direction => {
+      const current = targetSlide || getActiveSlide();
+      const index = slides.indexOf(current);
+      const nextIndex = Math.max(0, Math.min(slides.length - 1, index + direction));
+      targetSlide = slides[nextIndex];
+      railWrap.scrollTo({
+        left: getSlideLeft(targetSlide),
+        behavior: prefersReduced ? 'auto' : 'smooth'
+      });
+      window.clearTimeout(targetResetTimer);
+      targetResetTimer = window.setTimeout(() => { targetSlide = null; }, 500);
+    };
+    const cancelTarget = () => {
+      targetSlide = null;
+      window.clearTimeout(targetResetTimer);
+    };
+
+    const updateProgress = () => {
+      const active = Math.max(0, projs.indexOf(getActiveSlide(projs)));
+      if (progress) progress.style.width = `${((active + 1) / total) * 100}%`;
+      if (counter) counter.textContent = `${String(active + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+    };
+
+    prevBtn?.addEventListener('click', () => navigate(-1));
+    nextBtn?.addEventListener('click', () => navigate(1));
+
+    railWrap.addEventListener('scroll', updateProgress, { passive: true });
+    window.addEventListener('resize', updateProgress);
+    updateProgress();
+
+    let dragPointer = null, startX = 0, startY = 0, startScroll = 0, didDrag = false, suppressClick = false;
+    const dragThreshold = 5;
+
+    railWrap.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      cancelTarget();
+      dragPointer = e.pointerId;
+      didDrag = false;
+      suppressClick = false;
+      startX = e.clientX;
+      startY = e.clientY;
+      startScroll = railWrap.scrollLeft;
+    });
+
+    railWrap.addEventListener('pointermove', (e) => {
+      if (e.pointerId !== dragPointer) return;
+      const distanceX = e.clientX - startX;
+      const distanceY = e.clientY - startY;
+      if (!didDrag && Math.max(Math.abs(distanceX), Math.abs(distanceY)) < dragThreshold) return;
+      if (!didDrag) {
+        if (Math.abs(distanceY) > Math.abs(distanceX)) {
+          dragPointer = null;
+          return;
+        }
+        didDrag = true;
+        railWrap.setPointerCapture(e.pointerId);
+        railWrap.classList.add('is-dragging');
+        cursor?.classList.remove('is-hover');
+      }
+      e.preventDefault();
+      railWrap.scrollLeft = startScroll - distanceX;
+    });
+
+    const endDrag = (e) => {
+      if (e.pointerId !== dragPointer) return;
+      dragPointer = null;
+      railWrap.classList.remove('is-dragging');
+      cursor?.classList.remove('is-hover');
+      if (!didDrag) return;
+      suppressClick = true;
+      const closest = getActiveSlide();
+      railWrap.scrollTo({
+        left: getSlideLeft(closest),
+        behavior: prefersReduced ? 'auto' : 'smooth'
+      });
+      window.setTimeout(() => {
+        suppressClick = false;
+        didDrag = false;
+      }, 0);
+    };
+    railWrap.addEventListener('pointerup', endDrag);
+    railWrap.addEventListener('pointercancel', endDrag);
+    railWrap.addEventListener('dragstart', e => e.preventDefault());
+    railWrap.addEventListener('click', (e) => {
+      if (!suppressClick) return;
+      e.preventDefault();
+      e.stopPropagation();
+      suppressClick = false;
+      didDrag = false;
+    }, true);
+
+    railWrap.addEventListener('wheel', () => {
+      cancelTarget();
+    }, { passive: true });
+  }
+
+  /* Smooth scroll for anchors */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      const id = a.getAttribute('href');
+      if (id.length > 1) {
+        const target = document.querySelector(id);
+        if (target) {
+          e.preventDefault();
+          const offset = 80;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
