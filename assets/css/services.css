@@ -301,17 +301,24 @@
 
 .philosophy__ticker {
   margin-top: 80px;
+  margin-left: calc(50% - 50vw);
+  width: 100vw;
+  padding: 22px 0 18px;
   overflow: hidden;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(38px, 6vw, 96px);
+  font-size: clamp(40px, 6vw, 104px);
   letter-spacing: -0.03em;
   line-height: 1;
-  color: rgba(15,20,25,0.05);
+  color: rgba(15,20,25,0.11);
   white-space: nowrap;
+  border-top: 1px solid rgba(15,20,25,0.06);
+  border-bottom: 1px solid rgba(15,20,25,0.06);
+  background: rgba(15,20,25,0.015);
 }
 .philosophy__ticker-track {
   display: inline-block;
+  min-width: max-content;
   animation: marquee 40s linear infinite;
 }
 /* =========================================================
