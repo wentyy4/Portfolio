@@ -1,0 +1,39 @@
+/* =========================================================
+   Artem Web Studio — Portfolio
+   ========================================================= */
+
+:root {
+  --bg: #F7F8FA;
+  --bg-2: #EEF1F6;
+  --ink: #0F1419;
+  --ink-2: #2A2F39;
+  --muted: #6B7280;
+  --muted-2: #9CA3AF;
+  --line: rgba(15, 20, 25, 0.10);
+  --line-soft: rgba(15, 20, 25, 0.06);
+
+  --dark: #0A0D14;
+  --dark-2: #11151F;
+  --dark-3: #161B27;
+  --dark-line: rgba(255,255,255,0.10);
+  --dark-line-soft: rgba(255,255,255,0.06);
+  --dark-ink: #E8EBF0;
+  --dark-muted: #8B92A3;
+
+  --blue: #2563EB;
+  --blue-2: #3B82F6;
+  --blue-soft: #DBEAFE;
+  --cyan: #22D3EE;
+  --violet: #A78BFA;
+
+  --font-display: "Bricolage Grotesque", "Manrope", system-ui, sans-serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius: 18px;
+  --radius-lg: 26px;
+  --radius-sm: 10px;
+
+  --maxw: 1440px;
+  --pad-x: clamp(20px, 4vw, 64px);
+}
