@@ -92,18 +92,6 @@
   }, { threshold: 0.18, rootMargin: '0px 0px -60px 0px' });
   document.querySelectorAll('.step, .reveal-on-scroll').forEach(el => io.observe(el));
 
-  /* Folio rotate */
-  const folioWords = document.querySelectorAll('.folio-rotate');
-  if (folioWords.length) {
-    let idx = 0;
-    setInterval(() => {
-      folioWords.forEach(w => w.style.opacity = '0.35');
-      idx = (idx + 1) % folioWords.length;
-      folioWords[idx].style.opacity = '1';
-    }, 2200);
-  }
-
-
   /* Smooth scroll for anchors */
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', (e) => {
