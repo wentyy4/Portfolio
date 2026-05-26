@@ -20,6 +20,7 @@
   const isFine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
   if (isFine && !prefersReduced) {
+    document.documentElement.classList.add('has-custom-cursor');
     document.addEventListener('mousemove', (e) => {
       mx = e.clientX; my = e.clientY;
       dot.style.transform = `translate(${mx}px, ${my}px) translate(-50%, -50%)`;
